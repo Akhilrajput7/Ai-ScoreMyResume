@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import { useAuth } from "../hooks/useAuth";
 import { useState } from "react";
 import { useNavigate } from "react-router";
+import Loader from "../components/Loader";
 
 
 const Login = () => {
@@ -19,9 +20,9 @@ const Login = () => {
   };
 
   if(loading){
-    return(<main>
-       <h1> Loading...</h1>
-    </main>)
+    return (
+        <main><Loader></Loader></main>
+    )
   }
 
   return (
