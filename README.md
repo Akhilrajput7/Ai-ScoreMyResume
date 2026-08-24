@@ -195,6 +195,6 @@ npm run dev
 **Akhil Rajput**
 
 - GitHub: https://github.com/Akhilrajput7
-- LinkedIn: https://linkedin.com/in/your-linkedin
+- LinkedIn: www.linkedin.com/in/akhil-rajput-88670521a
 
 If you found this project useful, don't forget to ⭐ the repository!
