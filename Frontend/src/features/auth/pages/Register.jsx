@@ -6,7 +6,7 @@ import { useAuth } from "../hooks/useAuth";
 
 const Register = () => {
   const  navigate = useNavigate();
-  const [userName, setUserName] =  useState("");
+  const [username, setUserName] =  useState("");
   const [email, setEmail] =  useState("");
   const [password, setPassword] =  useState("");
 
@@ -15,7 +15,7 @@ const Register = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     // Handle registration logic here
-    await handleRegister({ userName, email, password });
+    await handleRegister({ username, email, password });
     navigate("/");
   };
 

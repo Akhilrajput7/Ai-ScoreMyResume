@@ -19,10 +19,10 @@ export const useAuth = () => {
     }
   };
 
-  const handleRegister = async ({ userName, email, password }) => {
+  const handleRegister = async ({ username, email, password }) => {
     setLoading(true);
     try {
-      const data = await register({ userName, email, password });
+      const data = await register({ username, email, password });
       setUser(data.user);
     } catch (err) {
     } finally {
