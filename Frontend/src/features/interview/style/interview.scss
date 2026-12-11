@@ -110,6 +110,27 @@ $severity-low: #3fb950;
     }
 }
 
+.resume-download-spinner {
+    display: inline-block;
+    width: 0.8rem;
+    height: 0.8rem;
+    margin-right: 0.8rem;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-top-color: currentColor;
+    border-radius: 50%;
+    animation: resume-download-spin 0.7s linear infinite;
+}
+
+.interview-nav > button[aria-busy='true'] > svg {
+    display: none;
+}
+
+@keyframes resume-download-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
 // ── Center Content ────────────────────────────────────────────────────────────
 .interview-content {
     flex: 1;
