@@ -6,7 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "npx nodemon server.js",
-    "build": "npm --prefix ../Frontend ci && npm --prefix ../Frontend run build",
+    "build": "npm --prefix ../Frontend ci --include=dev && npm --prefix ../Frontend run build",
     "prestart": "npm run build",
     "start": "node server.js"
   },
